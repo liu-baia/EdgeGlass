@@ -1,0 +1,4 @@
+build/
+lib/
+*.p12
+*.pass

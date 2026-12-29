@@ -1,0 +1,36 @@
+# Publish only the module, its instructions, and selected documentation.
+/*
+!/.gitignore
+!/.gitattributes
+!/AGENTS.md
+!/README.md
+!/module/
+/module/*
+!/module/.gitignore
+!/module/AndroidManifest.xml
+!/module/build.ps1
+!/module/prepare.ps1
+!/module/src/
+!/module/res/
+!/module/META-INF/
+!/docs/
+/docs/*
+!/docs/preview.jpg
+!/docs/third-party/
+!/delivery/
+/delivery/*
+!/delivery/使用说明.md
+
+# Keep generated artifacts and all signing material out of Git.
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.p12
+*.pass
+*.pem
+*.key
+*.log
+*.jar
+*.aar
+.env*
